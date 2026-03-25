@@ -19,7 +19,7 @@ function ChatContainer({selectUser,setSelectUser}) {
     (
       <div>
         <img src={assets.logo_icon} className='max-w-16' alt=""/>
-        
+        <p className='text-lg font-medium text-white'>CHAT ANYTIME, ANYWHERE , TO ANYONE</p>
       </div>
 
     )
